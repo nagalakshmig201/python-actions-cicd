@@ -7,9 +7,9 @@ services:
   gerrit:
     image: gerritcodereview/gerrit:3.11.3
     environment:
-      CANONICAL_WEB_URL: http://localhost:8080
+      CANONICAL_WEB_URL: http://localhost:8081
     ports:
-      - "127.0.0.1:8080:8080"
+      - "127.0.0.1:8081:8080"
       - "127.0.0.1:29418:29418"
     volumes:
       - gerrit-data:/var/gerrit

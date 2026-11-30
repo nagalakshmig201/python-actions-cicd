@@ -58,7 +58,7 @@ docker compose ps
 | Service | URL / port | Purpose |
 | --- | --- | --- |
 | FastAPI app | http://localhost:8000 | Demo service |
-| Gerrit | http://localhost:8080 and SSH port 29418 | Git code review |
+| Gerrit | http://localhost:8081 and SSH port 29418 | Git code review |
 | Prometheus | http://localhost:9090 | Scrapes app and Prometheus metrics |
 | Grafana | http://localhost:3000 | Provisioned app dashboard |
 
